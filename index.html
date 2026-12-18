@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haitham Khalifa — Java Backend Developer</title>
+    <meta name="description" content="Haitham Khalifa, Java backend developer and Computer Science student at Tanta University. Spring Boot, Spring Security, MariaDB. Looking for a backend internship." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <a href="#hero" class="brand">Haitham Khalifa</a>
+        <nav class="nav" aria-label="Sections">
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#learning" class="nav-link">Learning</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-status"><span class="status-dot"></span>Looking for an internship</div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="container hero-grid">
+          <div>
+            <p class="kicker">Computer Science student, Tanta University</p>
+            <h1 class="hero-title">Java backend developer who builds with Spring Boot.</h1>
+            <p class="hero-summary">
+              I build secure, transactional web applications with Spring Boot and MariaDB, and I practice problem solving in C++. I’m looking for a backend internship where I can learn from experienced engineers and contribute to real projects.
+            </p>
+            <div class="action-row">
+              <a href="https://drive.google.com/file/d/19p2OxG7tUl3AfPdxxVs3z6jfnE8eetPD/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open my CV</a>
+              <a href="#projects" class="btn btn-secondary">See my project</a>
+            </div>
+          </div>
+
+          <aside class="system-panel" aria-label="Quick facts">
+            <h2 class="panel-header">At a glance</h2>
+            <dl>
+              <div class="panel-row"><dt>Stack</dt><dd>Java, Spring Boot, MariaDB</dd></div>
+              <div class="panel-row"><dt>Studying</dt><dd>B.Sc. Computer Science</dd></div>
+              <div class="panel-row"><dt>GPA</dt><dd>3.66 / 4.0</dd></div>
+              <div class="panel-row"><dt>Graduating</dt><dd>2028</dd></div>
+              <div class="panel-row"><dt>Based in</dt><dd>Tanta, Egypt</dd></div>
+              <div class="panel-row"><dt>Wanted</dt><dd>Backend internship</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">About</h2>
+          <div class="content-split">
+            <div class="text-block">
+              <p>I like learning by building. I picked Java and Spring Boot, then built a full multi-branch store system with role-based access, transactional checkout and a normalized database to see how the pieces hold up together.</p>
+              <p>Competitive programming in C++ is how I train problem decomposition and complexity thinking. It also means I’m comfortable with data structures, graphs and dynamic programming when a backend problem needs them.</p>
+              <p>I speak Arabic natively and English at B1.</p>
+            </div>
+            <ul class="facts">
+              <li><strong>490+</strong><span>competitive programming problems solved</span></li>
+              <li><strong>54th</strong><span>of about 200 teams, ICPC ECPC 2025 qualifications</span></li>
+              <li><strong>11</strong><span>JPA entities in my largest project</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="skills-grid">
+            <div>
+              <h3 class="category-title">Backend</h3>
+              <ul class="skill-list">
+                <li>Spring Boot, Spring MVC</li>
+                <li>Spring Security</li>
+                <li>Spring Data JPA / Hibernate</li>
+                <li>REST APIs, Thymeleaf</li>
+                <li>Maven</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="category-title">Data</h3>
+              <ul class="skill-list">
+                <li>MySQL, MariaDB</li>
+                <li>Relational design (ER/EER modeling)</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="category-title">Languages and tools</h3>
+              <ul class="skill-list">
+                <li>Java, C++</li>
+                <li>Git, GitHub</li>
+                <li>Linux, Postman</li>
+                <li>IntelliJ IDEA, Chart.js</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-kind">Academic project</p>
+              <p class="entry-stack">Java, Spring Boot, Spring Security, MariaDB, Chart.js</p>
+              <p class="entry-stack">About 6,000 lines of Java</p>
+            </div>
+            <div>
+              <h3 class="entry-name">El Winsh: multi-branch store management and repair desk</h3>
+              <p class="entry-text">A web app for a three-branch store with a public catalog, point of sale, repair desk and management dashboard, used by four roles: Owner, Manager, Cashier and Technician.</p>
+              <ul class="detail-list">
+                <li>Spring Security with BCrypt, CSRF protection and session-based role access.</li>
+                <li>Branch isolation enforced in the service layer, so changing <code>branchId</code> in a URL is ignored or blocked.</li>
+                <li>Atomic POS checkout with <code>@Transactional</code>: stock updates, price snapshots and warranty registration succeed or fail together.</li>
+                <li>Normalized MariaDB schema with 11 JPA entities, <code>BigDecimal</code> money fields, frozen price and VAT on each sale, and soft-delete flags that keep old invoices and warranties intact.</li>
+                <li>English and Arabic (RTL) interface, Chart.js analytics, and CSV exports with formula-injection sanitization.</li>
+              </ul>
+              <a href="https://github.com/Haitham-Khalifa/elwinsh-store-management" target="_blank" rel="noopener noreferrer" class="link-action">View the source on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="learning" class="section">
+        <div class="container">
+          <h2 class="section-title">Problem solving and learning</h2>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-kind">Competitive programming</p>
+              <p class="entry-stack">C++</p>
+            </div>
+            <div>
+              <h3 class="entry-name">Codeforces, VJudge and ICPC ECPC</h3>
+              <p class="entry-text">Pupil on Codeforces with a max rating of 1222. I’ve solved 330+ problems on Codeforces and 160+ on VJudge, covering data structures, greedy, graphs and dynamic programming.</p>
+              <p class="entry-text">In August 2025 the Tanta University team placed 54th of about 200 teams in the ICPC ECPC 2025 qualifications.</p>
+              <a href="https://codeforces.com/profile/Hythem" target="_blank" rel="noopener noreferrer" class="link-action">Codeforces profile</a>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-kind">Coursera</p>
+              <p class="entry-stack">September 2026</p>
+            </div>
+            <div>
+              <h3 class="entry-name">Intermediate Java Development: Spring, Databases, Deployment</h3>
+              <p class="entry-text">Spring Boot, REST APIs, Spring Security, JDBC/Hibernate, design patterns, JUnit and Mockito, Docker.</p>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-kind">Coursera</p>
+              <p class="entry-stack">June 2026</p>
+            </div>
+            <div>
+              <h3 class="entry-name">Java Programming Fundamentals</h3>
+              <p class="entry-text">OOP, HashMap/ArrayList, file I/O and serialization, exception handling.</p>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry-meta">
+              <p class="entry-kind">University</p>
+              <p class="entry-stack">Expected 2028</p>
+            </div>
+            <div>
+              <h3 class="entry-name">Tanta University, Faculty of Computers and Informatics</h3>
+              <p class="entry-text">B.Sc. in Computer Science, GPA 3.66 / 4.0. Coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Systems, Operating Systems, Computer Networks, Software Engineering.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <div class="contact-grid">
+            <div>
+              <p class="contact-lead">The quickest way to reach me is email. I’ll reply as soon as I can.</p>
+              <div class="action-row">
+                <a href="mailto:haithamkhalifa06@gmail.com" class="btn btn-primary">Email me</a>
+                <a href="https://drive.google.com/file/d/19p2OxG7tUl3AfPdxxVs3z6jfnE8eetPD/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open my CV</a>
+              </div>
+            </div>
+            <ul class="directory">
+              <li><span>Email</span><a href="mailto:haithamkhalifa06@gmail.com">haithamkhalifa06@gmail.com</a></li>
+              <li><span>Phone</span><a href="tel:+201556445854">+20 155 644 5854</a></li>
+              <li><span>WhatsApp</span><a href="https://wa.me/201556445854" target="_blank" rel="noopener noreferrer">wa.me/201556445854</a></li>
+              <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/haithamkhalifa06" target="_blank" rel="noopener noreferrer">linkedin.com/in/haithamkhalifa06</a></li>
+              <li><span>GitHub</span><a href="https://github.com/Haitham-Khalifa" target="_blank" rel="noopener noreferrer">github.com/Haitham-Khalifa</a></li>
+              <li><span>Codeforces</span><a href="https://codeforces.com/profile/Hythem" target="_blank" rel="noopener noreferrer">codeforces.com/profile/Hythem</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="container">Haitham Khalifa, Tanta, Egypt</div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
