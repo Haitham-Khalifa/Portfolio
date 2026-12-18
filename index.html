@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Haitham Khalifa — Java Backend Developer</title>
     <meta name="description" content="Haitham Khalifa, Java backend developer and Computer Science student at Tanta University. Spring Boot, Spring Security, MariaDB. Looking for a backend internship." />
+    <meta property="og:title" content="Haitham Khalifa — Java Backend Developer" />
+    <meta property="og:description" content="Computer Science student at Tanta University building secure, transactional web applications with Java, Spring Boot, and MariaDB." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://haitham-khalifa.github.io/Portfolio/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -128,7 +132,52 @@
                 <li>Normalized MariaDB schema with 11 JPA entities, <code>BigDecimal</code> money fields, frozen price and VAT on each sale, and soft-delete flags that keep old invoices and warranties intact.</li>
                 <li>English and Arabic (RTL) interface, Chart.js analytics, and CSV exports with formula-injection sanitization.</li>
               </ul>
-              <a href="https://github.com/Haitham-Khalifa/elwinsh-store-management" target="_blank" rel="noopener noreferrer" class="link-action">View the source on GitHub</a>
+              <div class="entry-actions">
+                <a href="https://elwinsh-store-management-84e83.containers.snapdeploy.app" target="_blank" rel="noopener noreferrer" class="link-action">Live demo</a>
+                <a href="https://github.com/Haitham-Khalifa/elwinsh-store-management" target="_blank" rel="noopener noreferrer" class="link-action">View the source on GitHub</a>
+              </div>
+              <details class="demo-accounts">
+                <summary>Demo accounts &amp; login notes</summary>
+                <p class="demo-note">Hosted on a free-tier container — the first request may take 20–30 seconds to wake up. The public catalog loads without signing in; visit <code>/pos</code> or <code>/dashboard</code> to test staff roles.</p>
+                <div class="demo-table-wrap">
+                  <table class="demo-table">
+                    <thead>
+                      <tr>
+                        <th>Role</th>
+                        <th>Username</th>
+                        <th>Password</th>
+                        <th>Scope</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Owner</td>
+                        <td><code>owner</code></td>
+                        <td><code>password</code></td>
+                        <td>All 3 branches &amp; global settings</td>
+                      </tr>
+                      <tr>
+                        <td>Manager</td>
+                        <td><code>manager1</code></td>
+                        <td><code>password</code></td>
+                        <td>Branch 1 (El Geish)</td>
+                      </tr>
+                      <tr>
+                        <td>Cashier</td>
+                        <td><code>cashier1</code></td>
+                        <td><code>password</code></td>
+                        <td>Branch 1 (POS terminal)</td>
+                      </tr>
+                      <tr>
+                        <td>Technician</td>
+                        <td><code>tech1</code></td>
+                        <td><code>password</code></td>
+                        <td>Branch 1 (Repair desk)</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
             </div>
           </article>
         </div>
@@ -159,6 +208,7 @@
             <div>
               <h3 class="entry-name">Intermediate Java Development: Spring, Databases, Deployment</h3>
               <p class="entry-text">Spring Boot, REST APIs, Spring Security, JDBC/Hibernate, design patterns, JUnit and Mockito, Docker.</p>
+              <a href="https://coursera.org/verify/specialization/NZ1WGI173XIX" target="_blank" rel="noopener noreferrer" class="link-action">Verify certificate</a>
             </div>
           </article>
 
@@ -170,6 +220,7 @@
             <div>
               <h3 class="entry-name">Java Programming Fundamentals</h3>
               <p class="entry-text">OOP, HashMap/ArrayList, file I/O and serialization, exception handling.</p>
+              <a href="https://coursera.org/verify/specialization/ZDF2UUDC9OYQ" target="_blank" rel="noopener noreferrer" class="link-action">Verify certificate</a>
             </div>
           </article>
 
