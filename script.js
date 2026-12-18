@@ -2,12 +2,23 @@
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-link');
 
-window.addEventListener('scroll', () => {
+function updateActiveNav() {
   let activeId = '';
-  sections.forEach(section => {
-    if (window.scrollY >= section.offsetTop - 120) activeId = section.id;
-  });
+  const atBottom =
+    window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+
+  if (atBottom && sections.length) {
+    activeId = sections[sections.length - 1].id;
+  } else {
+    sections.forEach(section => {
+      if (window.scrollY >= section.offsetTop - 120) activeId = section.id;
+    });
+  }
+
   navLinks.forEach(link => {
     link.classList.toggle('active', link.getAttribute('href') === '#' + activeId);
   });
-}, { passive: true });
+}
+
+window.addEventListener('scroll', updateActiveNav, { passive: true });
+updateActiveNav();
